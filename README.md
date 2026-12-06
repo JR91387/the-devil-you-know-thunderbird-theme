@@ -24,8 +24,8 @@ Tip: View > Layout > Vertical View gives the familiar three-column layout.
 
 ## Install
 
-- From addons.thunderbird.net (coming soon).
-- Or download `the-devil-you-know-0.1.1.xpi` from the GitHub Releases page. Then open Thunderbird > Add-ons and Themes, click the gear, and choose Install Add-on From File.
+- From addons.thunderbird.net: https://addons.thunderbird.net/thunderbird/addon/the-devil-you-know/
+- Or download `the-devil-you-know-0.1.2.xpi` from the GitHub Releases page. Then open Thunderbird > Add-ons and Themes, click the gear, and choose Install Add-on From File.
 
 The self-hosted build updates itself from `updates.json`.
 
@@ -34,7 +34,9 @@ The self-hosted build updates itself from `updates.json`.
 | App | Tested version | Result |
 |---|---|---|
 | Thunderbird 140 ESR | 140.17.0esr | Works, light and dark |
-| Thunderbird, current release | 159.0 | Works, light and dark |
+| Thunderbird, current release | 161.0 | Works, light and dark |
+| Thunderbird beta | 162.0b4 | Works, light and dark |
+| Thunderbird nightly | 164.0a1 | Works, light and dark |
 | Betterbird | 153.8.0esr | Works, light and dark |
 
 On Thunderbird 140, a few toolbar and menu colors come from the manifest instead of the stylesheet. The look is the same.
@@ -68,7 +70,7 @@ More detail is in the [wiki](https://github.com/JR91387/the-devil-you-know-thund
 
 ## Build and test
 
-- `npm run build` writes `dist/the-devil-you-know-0.1.1.xpi` and `dist/the-devil-you-know-0.1.1-atn.xpi`.
+- `npm run build` writes `dist/the-devil-you-know-0.1.2.xpi` and `dist/the-devil-you-know-0.1.2-atn.xpi`.
 - `npm test` runs 12 checks: manifest, author header, package contents, ATN rules, the update feed matching the manifest version, manifest colors matching the stylesheet, and text contrast of at least 4.5:1.
 - `npm install` once, then `npm run lint` runs stylelint on the CSS.
 
