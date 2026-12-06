@@ -19,6 +19,15 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "0.1.2",
+          "update_link": "https://github.com/JR91387/the-devil-you-know-thunderbird-theme/releases/download/v0.1.2/the-devil-you-know-0.1.2.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
